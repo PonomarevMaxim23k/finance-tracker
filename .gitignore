@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vue
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+
+#Root
+FinanceTracker.Api/wwwroot/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# not ignore: Migrations/, package-lock.json, *.sln, *.csproj

@@ -1,0 +1,11 @@
+@FinanceTracker.Api_HostAddress = http://localhost:5090
+
+GET {{FinanceTracker.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FinanceTracker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

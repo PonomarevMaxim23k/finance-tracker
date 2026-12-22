@@ -1,0 +1,1285 @@
+{
+	"id": "e4853c07-8ae0-46f1-840a-a4fcb892c1c7",
+	"name": "FinanceTracker",
+	"timestamp": "2026-12-22T02:23:02.608Z",
+	"collection_id": "60967087-5f50508c-728c-4ebf-9c40-5995214dd807",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 44,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-22T02:22:51.934Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "04307fa5-557f-438f-b5fb-111bd8b48aa6",
+			"name": "Create \"Продукты\"",
+			"url": "https://localhost:7224/api/categories",
+			"time": 3072,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				3072
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "b2ef3ed0-f603-4454-9f7f-1350de8839e5",
+			"name": "Create \"Транспорт\"",
+			"url": "https://localhost:7224/api/categories",
+			"time": 196,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				196
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "fabebb10-9af2-4c93-81b6-5507e59c70ac",
+			"name": "Create \"Развлечения\"*",
+			"url": "https://localhost:7224/api/categories",
+			"time": 129,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				129
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "ded9c86c-832a-4d44-b3f1-f3dfe415db08",
+			"name": "List",
+			"url": "https://localhost:7224/api/categories",
+			"time": 591,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				591
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "d1157f57-2ff2-4f94-8d9a-6615c96f648c",
+			"name": "By Id",
+			"url": "https://localhost:7224/api/categories",
+			"time": 13,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				13
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "34012dae-0cfc-4ae9-a50a-5236325f9241",
+			"name": "Update",
+			"url": "https://localhost:7224/api/categories/1",
+			"time": 325,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				325
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "8e816e89-129d-42b2-a237-a08261d97b84",
+			"name": "Delete *",
+			"url": "https://localhost:7224/api/categories/3",
+			"time": 251,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				251
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "91626e2b-593f-4a50-94f2-4550a87a7a5c",
+			"name": "Validation error",
+			"url": "https://localhost:7224/api/categories",
+			"time": 77,
+			"responseCode": {
+				"code": 415,
+				"name": "Unsupported Media Type"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				77
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "59aa4ed9-dd5d-4db4-985e-32e2da633f9e",
+			"name": "Not found",
+			"url": "https://localhost:7224/api/categories/99999",
+			"time": 30,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				30
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "53ba0fb5-d308-42bb-8e84-de9cd20a7ce3",
+			"name": "Create \"Обед в столовой\"",
+			"url": "https://localhost:7224/api/expense-items",
+			"time": 186,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				186
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "4d031748-8921-4c47-a6c1-630f023788bd",
+			"name": "Create \"Такси\"",
+			"url": "https://localhost:7224/api/expense-items",
+			"time": 83,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				83
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "58bd7018-d960-4d47-8297-c4417a85a681",
+			"name": "Create \"Кофе\"*",
+			"url": "https://localhost:7224/api/expense-items",
+			"time": 223,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				223
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "bba1d0dd-dec2-422b-a1b9-70648876e541",
+			"name": "List",
+			"url": "https://localhost:7224/api/expense-items",
+			"time": 148,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				148
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "b1085a9b-f647-4eb4-90ef-92f7fa4bae64",
+			"name": "Filter by category",
+			"url": "https://localhost:7224/api/expense-items?categoryId=1",
+			"time": 47,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				47
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "6b745354-7690-401f-93ca-f97c59de1ae3",
+			"name": "Filter active",
+			"url": "https://localhost:7224/api/expense-items?isActive=true",
+			"time": 27,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				27
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "53f348e5-a37a-4522-b085-c6c15eaa84e6",
+			"name": "Update",
+			"url": "https://localhost:7224/api/expense-items/1",
+			"time": 104,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				104
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "b572bb05-ad1c-4de6-8541-5492c578f10d",
+			"name": "Delete *",
+			"url": "https://localhost:7224/api/expense-items/3",
+			"time": 180,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				180
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "8e664e20-7242-429e-bd96-ae7239d42bda",
+			"name": "Not found(bad category)",
+			"url": "https://localhost:7224/api/expense-items",
+			"time": 12,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				12
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "8fe77ca6-2d58-45c1-a02e-51f483a2168a",
+			"name": "Create tx1",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 319,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				319
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "568c294a-aaed-4989-8f23-add8e319c78f",
+			"name": "Create tx2 (simmilar)",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 159,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				159
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "5b415967-9460-4f4b-baae-078a76ddfc25",
+			"name": "List All",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 81,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				81
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "660ced21-7d6e-4a9f-bec9-2f40c82bc5eb",
+			"name": "By day",
+			"url": "https://localhost:7224/api/transactions?date=2026-12-20",
+			"time": 37,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				37
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "63bdca03-8329-4b2e-a29a-1c5839a86bdd",
+			"name": "By month",
+			"url": "https://localhost:7224/api/transactions?year=2026&month=12",
+			"time": 35,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				35
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "159d3224-bbe9-4d08-b0d1-168787849852",
+			"name": "By id",
+			"url": "https://localhost:7224/api/transactions/1",
+			"time": 29,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				29
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "4bbfad4e-2273-4d8d-8b36-8bc71c658fcf",
+			"name": "Update Comment",
+			"url": "https://localhost:7224/api/transactions/1",
+			"time": 63,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				63
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "1c5e6b07-4994-47f9-85bd-671563469e3e",
+			"name": "Limit-edge",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 33,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"201 Created": true
+			},
+			"testPassFailCounts": {
+				"201 Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				33
+			],
+			"allTests": [
+				{
+					"201 Created": true
+				}
+			]
+		},
+		{
+			"id": "fad389a5-efe3-46af-a8f6-f43a01d55dbc",
+			"name": "Limit-afterEdge",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 49,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Сообщение про дневной лимит": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Сообщение про дневной лимит": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				49
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Сообщение про дневной лимит": true
+				}
+			]
+		},
+		{
+			"id": "fd0462a8-9968-457d-9bf5-cf3b3b41009a",
+			"name": "Put-limit",
+			"url": "https://localhost:7224/api/transactions/1",
+			"time": 8,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Лимит перепроверен при редактировании": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Лимит перепроверен при редактировании": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				8
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Лимит перепроверен при редактировании": true
+				}
+			]
+		},
+		{
+			"id": "684145bb-6aba-4a02-8b11-110f33d4108b",
+			"name": "MinusAmount",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 23,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Есть ошибка по полю Amount": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Есть ошибка по полю Amount": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				23
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Есть ошибка по полю Amount": true
+				}
+			]
+		},
+		{
+			"id": "14984d61-70fe-4b42-81ce-e15f5a3f291e",
+			"name": "NotExistExpenseItem",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 7,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Статья не найдена": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Статья не найдена": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				7
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Статья не найдена": true
+				}
+			]
+		},
+		{
+			"id": "9f555251-07ff-4703-b3d8-7612f52acada",
+			"name": "ExpenseItem-Deactivation",
+			"url": "https://localhost:7224/api/expense-items/1",
+			"time": 28,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Статья стала неактивной": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Статья стала неактивной": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				28
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Статья стала неактивной": true
+				}
+			]
+		},
+		{
+			"id": "f47ed07e-bc41-4112-8780-a111f9b3fd6a",
+			"name": "Post-with-unactive",
+			"url": "https://localhost:7224/api/transactions",
+			"time": 7,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Запрет неактивной статьи": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Запрет неактивной статьи": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				7
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Запрет неактивной статьи": true
+				}
+			]
+		},
+		{
+			"id": "3d909cf3-86e2-4348-8c3a-d343fff7a098",
+			"name": "Transaction-blocking",
+			"url": "https://localhost:7224/api/transactions/1",
+			"time": 9,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Смена статьи запрещена": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Смена статьи запрещена": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				9
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Смена статьи запрещена": true
+				}
+			]
+		},
+		{
+			"id": "ed5728a8-0693-493e-a88a-209546a7e5af",
+			"name": "Other-transactions-able",
+			"url": "https://localhost:7224/api/transactions/1",
+			"time": 16,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Комментарий обновился": true,
+				"Статья не изменилась": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Комментарий обновился": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Статья не изменилась": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				16
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Комментарий обновился": true,
+					"Статья не изменилась": true
+				}
+			]
+		},
+		{
+			"id": "1ecca056-6689-43a9-97ee-a9afefe73c97",
+			"name": "Reactivation",
+			"url": "https://localhost:7224/api/expense-items/1",
+			"time": 66,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Статья снова активна": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Статья снова активна": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				66
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Статья снова активна": true
+				}
+			]
+		},
+		{
+			"id": "97f67ea3-cc15-4d77-8368-92ff93019b0d",
+			"name": "Delete-ExpenseItem-with-transactions",
+			"url": "https://localhost:7224/api/expense-items/1",
+			"time": 9,
+			"responseCode": {
+				"code": 409,
+				"name": "Conflict"
+			},
+			"tests": {
+				"409 Conflict": true,
+				"Нельзя удалить статью": true
+			},
+			"testPassFailCounts": {
+				"409 Conflict": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Нельзя удалить статью": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				9
+			],
+			"allTests": [
+				{
+					"409 Conflict": true,
+					"Нельзя удалить статью": true
+				}
+			]
+		},
+		{
+			"id": "a7091633-6bbd-40c3-80fe-038fcb12ecc0",
+			"name": "Delete-category-with-expenseItems",
+			"url": "https://localhost:7224/api/categories/1",
+			"time": 9,
+			"responseCode": {
+				"code": 409,
+				"name": "Conflict"
+			},
+			"tests": {
+				"409 Conflict": true,
+				"Нельзя удалить категорию": true
+			},
+			"testPassFailCounts": {
+				"409 Conflict": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Нельзя удалить категорию": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				9
+			],
+			"allTests": [
+				{
+					"409 Conflict": true,
+					"Нельзя удалить категорию": true
+				}
+			]
+		},
+		{
+			"id": "1e158cd5-5afe-4693-be6e-1140d4b7a946",
+			"name": "Wrong-Date",
+			"url": "https://localhost:7224/api/transactions?date=20-12-2026",
+			"time": 4,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"400 BadRequest": true,
+				"Подсказка про формат даты": true
+			},
+			"testPassFailCounts": {
+				"400 BadRequest": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Подсказка про формат даты": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				4
+			],
+			"allTests": [
+				{
+					"400 BadRequest": true,
+					"Подсказка про формат даты": true
+				}
+			]
+		},
+		{
+			"id": "73cc4c1c-47c3-4972-8e0a-17ba34bbfc6c",
+			"name": "Sticker-red",
+			"url": "https://localhost:7224/api/transactions/daily-summary?date=2026-12-20",
+			"time": 19,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Сумма дня = 1 000 000": true,
+				"Стикер red": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Сумма дня = 1 000 000": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Стикер red": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				19
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Сумма дня = 1 000 000": true,
+					"Стикер red": true
+				}
+			]
+		},
+		{
+			"id": "e958e038-c4b0-495f-8960-5ad99da88a3a",
+			"name": "Mth-delete",
+			"url": "https://localhost:7224/api/transactions/3",
+			"time": 28,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"204 NoContent": true
+			},
+			"testPassFailCounts": {
+				"204 NoContent": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				28
+			],
+			"allTests": [
+				{
+					"204 NoContent": true
+				}
+			]
+		},
+		{
+			"id": "b70c9a14-3019-4e38-9379-0694b4430907",
+			"name": "Sticker-yellow",
+			"url": "https://localhost:7224/api/transactions/daily-summary?date=2026-12-20",
+			"time": 6,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Сумма дня = 550.50": true,
+				"Стикер yellow": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Сумма дня = 550.50": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Стикер yellow": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				6
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Сумма дня = 550.50": true,
+					"Стикер yellow": true
+				}
+			]
+		},
+		{
+			"id": "e925f69b-4358-4956-8b13-c41359563875",
+			"name": "Sticker-green",
+			"url": "https://localhost:7224/api/transactions/daily-summary?date=2026-12-21",
+			"time": 7,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"200 OK": true,
+				"Сумма дня = 0": true,
+				"Стикер green": true
+			},
+			"testPassFailCounts": {
+				"200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Сумма дня = 0": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Стикер green": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				7
+			],
+			"allTests": [
+				{
+					"200 OK": true,
+					"Сумма дня = 0": true,
+					"Стикер green": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 6745,
+	"collection": {
+		"requests": [
+			{
+				"id": "04307fa5-557f-438f-b5fb-111bd8b48aa6",
+				"method": "POST"
+			},
+			{
+				"id": "b2ef3ed0-f603-4454-9f7f-1350de8839e5",
+				"method": "POST"
+			},
+			{
+				"id": "fabebb10-9af2-4c93-81b6-5507e59c70ac",
+				"method": "POST"
+			},
+			{
+				"id": "ded9c86c-832a-4d44-b3f1-f3dfe415db08",
+				"method": "GET"
+			},
+			{
+				"id": "d1157f57-2ff2-4f94-8d9a-6615c96f648c",
+				"method": "GET"
+			},
+			{
+				"id": "34012dae-0cfc-4ae9-a50a-5236325f9241",
+				"method": "PUT"
+			},
+			{
+				"id": "8e816e89-129d-42b2-a237-a08261d97b84",
+				"method": "DELETE"
+			},
+			{
+				"id": "91626e2b-593f-4a50-94f2-4550a87a7a5c",
+				"method": "POST"
+			},
+			{
+				"id": "59aa4ed9-dd5d-4db4-985e-32e2da633f9e",
+				"method": "GET"
+			},
+			{
+				"id": "53ba0fb5-d308-42bb-8e84-de9cd20a7ce3",
+				"method": "POST"
+			},
+			{
+				"id": "4d031748-8921-4c47-a6c1-630f023788bd",
+				"method": "POST"
+			},
+			{
+				"id": "58bd7018-d960-4d47-8297-c4417a85a681",
+				"method": "POST"
+			},
+			{
+				"id": "bba1d0dd-dec2-422b-a1b9-70648876e541",
+				"method": "GET"
+			},
+			{
+				"id": "b1085a9b-f647-4eb4-90ef-92f7fa4bae64",
+				"method": "GET"
+			},
+			{
+				"id": "6b745354-7690-401f-93ca-f97c59de1ae3",
+				"method": "GET"
+			},
+			{
+				"id": "53f348e5-a37a-4522-b085-c6c15eaa84e6",
+				"method": "PUT"
+			},
+			{
+				"id": "b572bb05-ad1c-4de6-8541-5492c578f10d",
+				"method": "DELETE"
+			},
+			{
+				"id": "8e664e20-7242-429e-bd96-ae7239d42bda",
+				"method": "GET"
+			},
+			{
+				"id": "8fe77ca6-2d58-45c1-a02e-51f483a2168a",
+				"method": "POST"
+			},
+			{
+				"id": "568c294a-aaed-4989-8f23-add8e319c78f",
+				"method": "POST"
+			},
+			{
+				"id": "5b415967-9460-4f4b-baae-078a76ddfc25",
+				"method": "GET"
+			},
+			{
+				"id": "660ced21-7d6e-4a9f-bec9-2f40c82bc5eb",
+				"method": "GET"
+			},
+			{
+				"id": "63bdca03-8329-4b2e-a29a-1c5839a86bdd",
+				"method": "GET"
+			},
+			{
+				"id": "159d3224-bbe9-4d08-b0d1-168787849852",
+				"method": "GET"
+			},
+			{
+				"id": "4bbfad4e-2273-4d8d-8b36-8bc71c658fcf",
+				"method": "PUT"
+			},
+			{
+				"id": "1c5e6b07-4994-47f9-85bd-671563469e3e",
+				"method": "POST"
+			},
+			{
+				"id": "fad389a5-efe3-46af-a8f6-f43a01d55dbc",
+				"method": "POST"
+			},
+			{
+				"id": "fd0462a8-9968-457d-9bf5-cf3b3b41009a",
+				"method": "PUT"
+			},
+			{
+				"id": "684145bb-6aba-4a02-8b11-110f33d4108b",
+				"method": "POST"
+			},
+			{
+				"id": "14984d61-70fe-4b42-81ce-e15f5a3f291e",
+				"method": "POST"
+			},
+			{
+				"id": "9f555251-07ff-4703-b3d8-7612f52acada",
+				"method": "PUT"
+			},
+			{
+				"id": "f47ed07e-bc41-4112-8780-a111f9b3fd6a",
+				"method": "POST"
+			},
+			{
+				"id": "3d909cf3-86e2-4348-8c3a-d343fff7a098",
+				"method": "PUT"
+			},
+			{
+				"id": "ed5728a8-0693-493e-a88a-209546a7e5af",
+				"method": "PUT"
+			},
+			{
+				"id": "1ecca056-6689-43a9-97ee-a9afefe73c97",
+				"method": "PUT"
+			},
+			{
+				"id": "97f67ea3-cc15-4d77-8368-92ff93019b0d",
+				"method": "DELETE"
+			},
+			{
+				"id": "a7091633-6bbd-40c3-80fe-038fcb12ecc0",
+				"method": "DELETE"
+			},
+			{
+				"id": "1e158cd5-5afe-4693-be6e-1140d4b7a946",
+				"method": "GET"
+			},
+			{
+				"id": "73cc4c1c-47c3-4972-8e0a-17ba34bbfc6c",
+				"method": "GET"
+			},
+			{
+				"id": "e958e038-c4b0-495f-8960-5ad99da88a3a",
+				"method": "DELETE"
+			},
+			{
+				"id": "b70c9a14-3019-4e38-9379-0694b4430907",
+				"method": "GET"
+			},
+			{
+				"id": "e925f69b-4358-4956-8b13-c41359563875",
+				"method": "GET"
+			}
+		]
+	}
+}
